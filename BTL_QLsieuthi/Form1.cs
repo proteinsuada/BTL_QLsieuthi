@@ -16,5 +16,10 @@ namespace BTL_QLsieuthi
         {
             InitializeComponent();
         }
+
+        private void danhMụcToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
