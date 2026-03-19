@@ -15,10 +15,7 @@ namespace BTL_QLsieuthi
         public Form1()
         {
             InitializeComponent();
-            đăngXuấtToolStripMenuItem.Click += đăngXuấtToolStripMenuItem_Click;
-            phânQuyềnToolStripMenuItem.Click += phânQuyềnToolStripMenuItem_Click;
-            tàiKhoảnToolStripMenuItem.Click += tàiKhoảnToolStripMenuItem_Click;
-        }
+          }
 
         private void danhMụcToolStripMenuItem_Click(object sender, EventArgs e)
         {

@@ -29,20 +29,20 @@
         private void InitializeComponent()
         {
             this.grbTaiKhoan = new System.Windows.Forms.GroupBox();
-            this.gbDanhSach = new System.Windows.Forms.GroupBox();
-            this.lblTenDangNhap = new System.Windows.Forms.Label();
-            this.txtTenDangNhap = new System.Windows.Forms.TextBox();
-            this.lblMatKhau = new System.Windows.Forms.Label();
-            this.txtMatKhau = new System.Windows.Forms.TextBox();
-            this.chkHien = new System.Windows.Forms.CheckBox();
-            this.button1 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
-            this.button3 = new System.Windows.Forms.Button();
             this.button4 = new System.Windows.Forms.Button();
+            this.button3 = new System.Windows.Forms.Button();
+            this.button2 = new System.Windows.Forms.Button();
+            this.button1 = new System.Windows.Forms.Button();
+            this.chkHien = new System.Windows.Forms.CheckBox();
+            this.txtMatKhau = new System.Windows.Forms.TextBox();
+            this.lblMatKhau = new System.Windows.Forms.Label();
+            this.txtTenDangNhap = new System.Windows.Forms.TextBox();
+            this.lblTenDangNhap = new System.Windows.Forms.Label();
+            this.gbDanhSach = new System.Windows.Forms.GroupBox();
             this.dgvTaiKhoan = new System.Windows.Forms.DataGridView();
-            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.colTenDangNhap = new System.Windows.Forms.DataGridViewTextBoxColumn();
             this.colQuyen = new System.Windows.Forms.DataGridViewTextBoxColumn();
+            this.backgroundWorker1 = new System.ComponentModel.BackgroundWorker();
             this.grbTaiKhoan.SuspendLayout();
             this.gbDanhSach.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvTaiKhoan)).BeginInit();
@@ -66,48 +66,42 @@
             this.grbTaiKhoan.TabStop = false;
             this.grbTaiKhoan.Text = "Tài khoản";
             // 
-            // gbDanhSach
+            // button4
             // 
-            this.gbDanhSach.Controls.Add(this.dgvTaiKhoan);
-            this.gbDanhSach.Location = new System.Drawing.Point(10, 170);
-            this.gbDanhSach.Name = "gbDanhSach";
-            this.gbDanhSach.Size = new System.Drawing.Size(810, 310);
-            this.gbDanhSach.TabIndex = 1;
-            this.gbDanhSach.TabStop = false;
-            this.gbDanhSach.Text = "Danh sách tài khoản";
+            this.button4.Location = new System.Drawing.Point(703, 92);
+            this.button4.Name = "button4";
+            this.button4.Size = new System.Drawing.Size(85, 32);
+            this.button4.TabIndex = 8;
+            this.button4.Text = "Xóa";
+            this.button4.UseVisualStyleBackColor = true;
             // 
-            // lblTenDangNhap
+            // button3
             // 
-            this.lblTenDangNhap.AutoSize = true;
-            this.lblTenDangNhap.Location = new System.Drawing.Point(20, 35);
-            this.lblTenDangNhap.Name = "lblTenDangNhap";
-            this.lblTenDangNhap.Size = new System.Drawing.Size(98, 16);
-            this.lblTenDangNhap.TabIndex = 0;
-            this.lblTenDangNhap.Text = "Tên đăng nhập";
+            this.button3.Location = new System.Drawing.Point(608, 92);
+            this.button3.Name = "button3";
+            this.button3.Size = new System.Drawing.Size(85, 32);
+            this.button3.TabIndex = 7;
+            this.button3.Text = "Sửa";
+            this.button3.UseVisualStyleBackColor = true;
             // 
-            // txtTenDangNhap
+            // button2
             // 
-            this.txtTenDangNhap.Location = new System.Drawing.Point(130, 32);
-            this.txtTenDangNhap.Name = "txtTenDangNhap";
-            this.txtTenDangNhap.Size = new System.Drawing.Size(200, 22);
-            this.txtTenDangNhap.TabIndex = 1;
+            this.button2.Location = new System.Drawing.Point(512, 92);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(86, 32);
+            this.button2.TabIndex = 6;
+            this.button2.Text = "Thêm";
+            this.button2.UseVisualStyleBackColor = true;
             // 
-            // lblMatKhau
+            // button1
             // 
-            this.lblMatKhau.AutoSize = true;
-            this.lblMatKhau.Location = new System.Drawing.Point(20, 70);
-            this.lblMatKhau.Name = "lblMatKhau";
-            this.lblMatKhau.Size = new System.Drawing.Size(62, 16);
-            this.lblMatKhau.TabIndex = 2;
-            this.lblMatKhau.Text = "Mật Khẩu";
-            // 
-            // txtMatKhau
-            // 
-            this.txtMatKhau.Location = new System.Drawing.Point(130, 67);
-            this.txtMatKhau.Name = "txtMatKhau";
-            this.txtMatKhau.Size = new System.Drawing.Size(200, 22);
-            this.txtMatKhau.TabIndex = 3;
-            this.txtMatKhau.UseSystemPasswordChar = true;
+            this.button1.Location = new System.Drawing.Point(417, 92);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(85, 32);
+            this.button1.TabIndex = 5;
+            this.button1.Text = "Làm mới";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // chkHien
             // 
@@ -120,41 +114,48 @@
             this.chkHien.UseVisualStyleBackColor = true;
             this.chkHien.CheckedChanged += new System.EventHandler(this.chkHien_CheckedChanged);
             // 
-            // button1
+            // txtMatKhau
             // 
-            this.button1.Location = new System.Drawing.Point(417, 92);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(85, 32);
-            this.button1.TabIndex = 5;
-            this.button1.Text = "Làm mới";
-            this.button1.UseVisualStyleBackColor = true;
+            this.txtMatKhau.Location = new System.Drawing.Point(130, 67);
+            this.txtMatKhau.Name = "txtMatKhau";
+            this.txtMatKhau.Size = new System.Drawing.Size(200, 22);
+            this.txtMatKhau.TabIndex = 3;
+            this.txtMatKhau.UseSystemPasswordChar = true;
             // 
-            // button2
+            // lblMatKhau
             // 
-            this.button2.Location = new System.Drawing.Point(512, 92);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(86, 32);
-            this.button2.TabIndex = 6;
-            this.button2.Text = "Thêm";
-            this.button2.UseVisualStyleBackColor = true;
+            this.lblMatKhau.AutoSize = true;
+            this.lblMatKhau.Location = new System.Drawing.Point(20, 70);
+            this.lblMatKhau.Name = "lblMatKhau";
+            this.lblMatKhau.Size = new System.Drawing.Size(62, 16);
+            this.lblMatKhau.TabIndex = 2;
+            this.lblMatKhau.Text = "Mật Khẩu";
             // 
-            // button3
+            // txtTenDangNhap
             // 
-            this.button3.Location = new System.Drawing.Point(608, 92);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(85, 32);
-            this.button3.TabIndex = 7;
-            this.button3.Text = "Sửa";
-            this.button3.UseVisualStyleBackColor = true;
+            this.txtTenDangNhap.Location = new System.Drawing.Point(130, 32);
+            this.txtTenDangNhap.Name = "txtTenDangNhap";
+            this.txtTenDangNhap.Size = new System.Drawing.Size(200, 22);
+            this.txtTenDangNhap.TabIndex = 1;
             // 
-            // button4
+            // lblTenDangNhap
             // 
-            this.button4.Location = new System.Drawing.Point(703, 92);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(85, 32);
-            this.button4.TabIndex = 8;
-            this.button4.Text = "Xóa";
-            this.button4.UseVisualStyleBackColor = true;
+            this.lblTenDangNhap.AutoSize = true;
+            this.lblTenDangNhap.Location = new System.Drawing.Point(20, 35);
+            this.lblTenDangNhap.Name = "lblTenDangNhap";
+            this.lblTenDangNhap.Size = new System.Drawing.Size(98, 16);
+            this.lblTenDangNhap.TabIndex = 0;
+            this.lblTenDangNhap.Text = "Tên đăng nhập";
+            // 
+            // gbDanhSach
+            // 
+            this.gbDanhSach.Controls.Add(this.dgvTaiKhoan);
+            this.gbDanhSach.Location = new System.Drawing.Point(10, 170);
+            this.gbDanhSach.Name = "gbDanhSach";
+            this.gbDanhSach.Size = new System.Drawing.Size(810, 310);
+            this.gbDanhSach.TabIndex = 1;
+            this.gbDanhSach.TabStop = false;
+            this.gbDanhSach.Text = "Danh sách tài khoản";
             // 
             // dgvTaiKhoan
             // 
@@ -208,6 +209,7 @@
             this.ShowIcon = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Hệ Thống Quản Lý Siêu Thị MAD - [Tài khoản]";
+            this.Load += new System.EventHandler(this.FrmTaiKhoan_Load);
             this.grbTaiKhoan.ResumeLayout(false);
             this.grbTaiKhoan.PerformLayout();
             this.gbDanhSach.ResumeLayout(false);
