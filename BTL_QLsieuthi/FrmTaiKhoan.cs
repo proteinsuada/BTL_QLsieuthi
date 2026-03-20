@@ -25,7 +25,8 @@ namespace BTL_QLsieuthi
             button2.Click += button2_Click; // Thêm
             button3.Click += button3_Click; // Sửa mật khẩu
             button4.Click += button4_Click; // Xóa
-            dgvTaiKhoan.SelectionChanged += dgvTaiKhoan_SelectionChanged;
+
+            dgvTaiKhoan.CellClick += dgvTaiKhoan_CellClick;
         }
 
         private void FrmTaiKhoan_Load(object sender, EventArgs e)
@@ -36,7 +37,12 @@ namespace BTL_QLsieuthi
             dgvTaiKhoan.AutoGenerateColumns = false;
             colTenDangNhap.DataPropertyName = "TenDangNhap";
             colQuyen.DataPropertyName = "Quyen";
+
             TaiDuLieuLenGrid();
+
+            txtTenDangNhap.Clear();
+            txtMatKhau.Clear();
+            txtTenDangNhap.Focus();
         }
 
         private void FrmTaiKhoan_FormClosed(object sender, FormClosedEventArgs e)
@@ -56,14 +62,20 @@ namespace BTL_QLsieuthi
                 da.Fill(dt);
                 dgvTaiKhoan.DataSource = dt;
             }
+
+            // Không tự chọn dòng
+            dgvTaiKhoan.ClearSelection();
+            dgvTaiKhoan.CurrentCell = null;
         }
-            
+
         private void button1_Click(object sender, EventArgs e)
         {
             txtTenDangNhap.Clear();
             txtMatKhau.Clear();
-            txtTenDangNhap.Focus();
+
             TaiDuLieuLenGrid();
+
+            txtTenDangNhap.Focus();
         }
 
         private void button2_Click(object sender, EventArgs e)
@@ -84,7 +96,7 @@ namespace BTL_QLsieuthi
             {
                 cmd.Parameters.AddWithValue("@TenDangNhap", tenDangNhap);
                 cmd.Parameters.AddWithValue("@MatKhau", matKhau);
-                cmd.Parameters.AddWithValue("@Quyen", "NVBH");
+                cmd.Parameters.AddWithValue("@Quyen", DBNull.Value);
 
                 try
                 {
@@ -155,24 +167,20 @@ namespace BTL_QLsieuthi
             }
         }
 
-        private void dgvTaiKhoan_SelectionChanged(object sender, EventArgs e)
+        private void dgvTaiKhoan_CellClick(object sender, DataGridViewCellEventArgs e)
         {
-            if (dgvTaiKhoan.CurrentRow == null)
+            if (e.RowIndex < 0)
             {
                 return;
             }
 
-            var cell = dgvTaiKhoan.CurrentRow.Cells["colTenDangNhap"].Value;
-            if (cell != null)
-            {
-                txtTenDangNhap.Text = cell.ToString();
-            }
+            var cell = dgvTaiKhoan.Rows[e.RowIndex].Cells["colTenDangNhap"].Value;
+            txtTenDangNhap.Text = cell == null ? string.Empty : cell.ToString();
         }
 
         private void chkHien_CheckedChanged(object sender, EventArgs e)
         {
             txtMatKhau.UseSystemPasswordChar = !chkHien.Checked;
         }
-
     }
 }

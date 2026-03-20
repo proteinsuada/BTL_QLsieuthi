@@ -1,4 +1,6 @@
-﻿namespace BTL_QLsieuthi
+﻿using System;
+
+namespace BTL_QLsieuthi
 {
     partial class FrmPhanQuyen
     {
@@ -49,7 +51,6 @@
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Chọn tài khoản";
-            this.groupBox1.Enter += new System.EventHandler(this.groupBox1_Enter);
             // 
             // groupBox2
             // 
@@ -94,7 +95,6 @@
             this.clbQuyen.Name = "clbQuyen";
             this.clbQuyen.Size = new System.Drawing.Size(668, 123);
             this.clbQuyen.TabIndex = 6;
-            this.clbQuyen.SelectedIndexChanged += new System.EventHandler(this.clbQuyen_SelectedIndexChanged);
             // 
             // button1
             // 
