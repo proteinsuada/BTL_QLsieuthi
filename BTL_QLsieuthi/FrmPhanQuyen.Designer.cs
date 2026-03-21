@@ -31,9 +31,9 @@ namespace BTL_QLsieuthi
         private void InitializeComponent()
         {
             this.groupBox1 = new System.Windows.Forms.GroupBox();
-            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.label1 = new System.Windows.Forms.Label();
             this.cboTaiKhoan = new System.Windows.Forms.ComboBox();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
             this.clbQuyen = new System.Windows.Forms.CheckedListBox();
             this.button1 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
@@ -51,16 +51,6 @@ namespace BTL_QLsieuthi
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "Chọn tài khoản";
-            // 
-            // groupBox2
-            // 
-            this.groupBox2.Controls.Add(this.clbQuyen);
-            this.groupBox2.Location = new System.Drawing.Point(12, 141);
-            this.groupBox2.Name = "groupBox2";
-            this.groupBox2.Size = new System.Drawing.Size(718, 185);
-            this.groupBox2.TabIndex = 1;
-            this.groupBox2.TabStop = false;
-            this.groupBox2.Text = "Chọn quyền";
             // 
             // label1
             // 
@@ -84,6 +74,16 @@ namespace BTL_QLsieuthi
             this.cboTaiKhoan.Size = new System.Drawing.Size(255, 24);
             this.cboTaiKhoan.TabIndex = 5;
             // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.clbQuyen);
+            this.groupBox2.Location = new System.Drawing.Point(12, 141);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(718, 185);
+            this.groupBox2.TabIndex = 1;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Chọn quyền";
+            // 
             // clbQuyen
             // 
             this.clbQuyen.CheckOnClick = true;
@@ -98,6 +98,7 @@ namespace BTL_QLsieuthi
             // 
             // button1
             // 
+            this.button1.DialogResult = System.Windows.Forms.DialogResult.Cancel;
             this.button1.Location = new System.Drawing.Point(405, 356);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(140, 38);
@@ -116,8 +117,10 @@ namespace BTL_QLsieuthi
             // 
             // FrmPhanQuyen
             // 
+            this.AcceptButton = this.button2;
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.CancelButton = this.button1;
             this.ClientSize = new System.Drawing.Size(742, 423);
             this.Controls.Add(this.button2);
             this.Controls.Add(this.button1);
