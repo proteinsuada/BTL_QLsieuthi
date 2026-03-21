@@ -103,7 +103,8 @@
       <DependentUpon>loại sản phẩm.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Nhanvien.resx">
-      <DependentUpon>Nhanvien.cs</DependentUpon>
+</EmbeddedResource>
+        <DependentUpon>Nhanvien.cs</DependentUpon>
     <EmbeddedResource Include="FrmDangNhap.resx">
       <DependentUpon>FrmDangNhap.cs</DependentUpon>
     </EmbeddedResource>
