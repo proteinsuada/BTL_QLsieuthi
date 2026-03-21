@@ -6,7 +6,7 @@ using System.Windows.Forms;
 
 namespace BTL_QLsieuthi
 {
-    internal static class Program
+    internal static class Program 
     {
         /// <summary>
         /// The main entry point for the application.
@@ -16,7 +16,7 @@ namespace BTL_QLsieuthi
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new Form1());
+            Application.Run(new FrmDangNhap());
         }
     }
 }
